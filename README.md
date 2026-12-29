@@ -10,7 +10,7 @@ in mind. 5+ years in production across AI, fintech, healthtech and automotive.
 
 Client code is private, so each case study shows what I built and what changed.
 
-- **[Sagiliti](https://midhatahir.com/projects/sagiliti)**, US utility-data platform (engineering lead).
+- **[BillE](https://midhatahir.com/projects/sagiliti)**, a product of Sagiliti, a US utility-data platform (engineering lead for BillE).
   Found and fixed a sync rule that silently skipped inactive accounts: about 760 more customer accounts are now
   fetched automatically. Led R&D into AI-assisted browser automation that records a portal's own API calls once and
   replays them. *Python, FastAPI, Playwright, React, Next.js*

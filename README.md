@@ -31,5 +31,5 @@ Docker, Kubernetes, GitHub Actions, Jest, Stripe, OpenAI and Azure OpenAI APIs, 
 
 ## Community
 
-Global Ambassador, WomenTech Network · President, Pakistan Women Engineers Federation · talks on AI in engineering
+Founded a women-in-tech community at NED University (about 700 members) · Global Ambassador, WomenTech Network · President, Pakistan Women Engineers Federation · talks on AI in engineering
 (NED University) and LinkedIn for engineers (Sohail University) · Encode Club Hackathon London: top 12 of 500+.
